@@ -98,7 +98,7 @@
     "ts-to-zod": "^1.11.0",
     "typescript": "4.3.4",
     "xml-js": "^1.6.11",
-    "yaml": "^1.10.2"
+    "yaml": "^1.10.3"
   },
   "devDependencies": {
     "@types/lodash": "^4.14.170",
